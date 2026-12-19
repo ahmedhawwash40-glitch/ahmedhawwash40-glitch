@@ -8,7 +8,7 @@ What I put here starts from a problem I have actually met in a hospital or a cli
 
 ## Current work
 
-**Sequencing-error correction in 16S reads.** Solo entry in the Egyptian Bioinformatics Workshop 2026 Kaggle competition (Nile University, with PROTEINEA): finding sequencing errors in 16S reads from quality scores and paired reads.
+**Sequencing-error correction in 16S reads.** Solo entry in the Egyptian Bioinformatics Workshop 2026 Kaggle competition (Nile University, with PROTEINEA): finding sequencing errors in 16S reads from quality scores and paired reads. Write-up: [16s-read-error-correction](https://github.com/ahmedhawwash40-glitch/16s-read-error-correction).
 
 **Childhood vaccination coverage in Egypt.** Project lead on a five-person master's group project measuring childhood vaccination coverage in Egypt: a RAG-based prototype to predict and map coverage gaps, with an initial focus on Hepatitis B, DTP and measles.
 
