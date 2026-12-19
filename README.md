@@ -23,7 +23,7 @@ What I put here starts from a problem I have actually met in a hospital or a cli
 
 ## Tools I work with
 
-Python, Kaggle notebooks, Hugging Face Spaces, Wan 2.2, LongCat-Video, FFmpeg, Remotion, Whisper, Claude.
+Python, Kaggle notebooks, Hugging Face Spaces, Wan 2.2, LongCat-Video, FFmpeg, Remotion, Whisper.
 
 ## Elsewhere
 
