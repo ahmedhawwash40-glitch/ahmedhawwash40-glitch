@@ -30,3 +30,10 @@ Python, Kaggle notebooks, Hugging Face Spaces, Wan 2.2, LongCat-Video, FFmpeg, R
 - LinkedIn: https://www.linkedin.com/in/ahmed-hawwash-643998426/
 - ORCID: https://orcid.org/0009-0009-6309-460X
 - Kaggle: https://www.kaggle.com/ahmedhawwash
+
+## الكورسات / Courses
+
+- [الذكاء الاصطناعي في الرعاية الصحية (31 درسًا)](https://howash.gumroad.com/l/ai-in-healthcare/HEALTH50FIRST10)
+- [Claude الكاملة للمبتدئين (15 درسًا)](https://howash.gumroad.com/l/claude-complete-beginner-course/CLAUDE50FIRST10)
+- [هندسة الأوامر (18 درسًا)](https://howash.gumroad.com/l/prompt-engineering/PROMPT50FIRST10)
+- [الكتابة البحثية بالذكاء الاصطناعي (18 درسًا)](https://howash.gumroad.com/l/research-writing-ai/RESEARCH50FIRST10)
